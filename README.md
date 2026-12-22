@@ -55,8 +55,7 @@ These come from invented data with patterns built in, so they show the method, n
 
 The cleaned table feeds a one-page Excel dashboard with five KPI cards, a weekday-by-time heatmap, four charts, and slicers.
 
-![Dashboard](Images/dashboard_overview.png)
-![Charts](Images/dashboard_charts.png)
+<img src="Images/dashboard_overview.png" alt="Dashboard" height="250"> <img src="Images/dashboard_charts.png" alt="Dashboard" height="250">
 
 *The Excel workbook itself is not included in this repository.*
 
