@@ -18,9 +18,13 @@ A small clinic exports its appointments to a spreadsheet, but the export is unre
 | Dates stored as text in 3 different formats | many |
 | Appointment dated before its booking date | 12 |
 
+<img src="Images/readme_before_after.png" alt="Data flow: raw CSV to clean table, with a review table for flagged rows" height="250">
+
 You can't trust a no-show rate from data like this, so it has to be cleaned first.
 
 ## What I did
+
+<img src="Images/readme_pipeline.png" alt="Data flow: raw CSV to clean table, with a review table for flagged rows" height="250">
 
 1. **Loaded** the CSV into a staging table with every column as text, so nothing is changed on import.
 2. **Profiled** the problems (duplicates, spellings, blanks) before fixing anything.
